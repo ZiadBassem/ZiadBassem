@@ -10,6 +10,12 @@ I combine **engineering intuition** from 18 months working on industrial air com
 
 ---
 
+## Certifications
+- **CS50x: Introduction to Computer Science**, Harvard University, 2026 · [Verify certificate](https://cs50.harvard.edu/certificates/28f27bab-9457-4697-9d42-32ad643c780e)
+  - Final project: [Solar Payback](https://github.com/ZiadBassem/solar-payback), a rooftop solar sizing and payback calculator for Egyptian homes (Python, Flask, SQLite, NASA POWER) · [Video demo](https://youtu.be/Hf-Obcftmlo)
+
+---
+
 <!-- proof-wall:start -->
 ## 📈 Proof wall (auto-updated)
 **2** solutions published · **0**/150 NeetCode · **25** topics covered · since Oct 2026
